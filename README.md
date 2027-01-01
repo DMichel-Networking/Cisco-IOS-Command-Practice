@@ -27,16 +27,6 @@ This repository documents my ongoing effort to develop practical Cisco IOS comma
 
 Each command is practiced repeatedly across compatible network devices and different network conditions to reinforce both syntax and practical understanding.
 
-## Progress Tracker
-
-| Command | Target Reps | Completed Reps | Status |
-|---|---:|---:|---|
-| `show ip interface brief` | 100 | 100 | Completed |
-| `show interfaces` | 100 | 0 | Not Started |
-| `show running-config` | 100 | 0 | Not Started |
-| `show ip route` | 100 | 0 | Not Started |
-| `show interfaces status` | 100 | 0 | Not Started |
-
 ## Long-Term Goal
 
 Develop the confidence and technical proficiency necessary to configure, verify, maintain, and troubleshoot enterprise networking environments independently.
